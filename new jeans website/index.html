@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stylit</title>
+
+    <!-- font - font dari google  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav>
+        <a href="#" class="nav-logo">Stylit</a>
+
+        <ul class="nav-links">
+            <li><a href="#katalog">Catalog</a></li>
+            <li><a href="#fitur">Services</a></li>
+            <li><a href="#newsletter">Contact</a></li>
+        </ul>
+
+        <!-- Cart button -->
+        <button class="nav-cart">🛒 List</button>
+    </nav>
+
+
+    <header class="hero" id="beranda">
+        <span class="hero-badge">✦ New collection 2026</span>
+        <h1>Find your<br /><span>Style</span></h1>
+        <p>Pick anything from your style, it's all here</p>
+
+        <div class="hero-btns">
+            <a href="#katalog" class="btn-primary">View catalog</a>
+            <a href="#fitur" class="btn-outline">About Us</a>
+        </div>
+    </header>
+
+    <!-- layanan / services kita -->
+
+    <section class="features-strip" id="fitur">
+        <div class="features-grid">
+
+            <!-- Feature 1 — Edit icon, title, and description freely -->
+            <div class="feature-item">
+                <span class="feature-icon">🚚</span>
+                <h3>Free Shipping</h3>
+                <p>Free shipping on all orders over Rp. 300.000</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-item">
+                <span class="feature-icon">↩️</span>
+                <h3>30-Day Return</h3>
+                <p>Not satisfied? Return within 30 days with no questions asked</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-item">
+                <span class="feature-icon">🔒</span>
+                <h3>Safe payment</h3>
+                <p>Transactions are encrypted and fully protected.</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-item">
+                <span class="feature-icon">🎧</span>
+                <h3>Support 24/7</h3>
+                <p>We will be ready to help you anytime</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- seksi product catalog -->
+
+    <main>
+        <div class="section" id="katalog">
+
+            <div class="section-header">
+                <p class="section-label">✦ products</p>
+                <h2 class="section-title">Featured Products</h2>
+            </div>
+
+            <!-- Filter buttons.-->
+
+            <div class="filter-bar">
+                <button class="filter-btn">All</button>
+                <button class="filter-btn">Tops</button>
+                <button class="filter-btn">Bottoms</button>
+                <button class="filter-btn">Hoodies</button>
+                <button class="filter-btn">Accessories</button>
+            </div>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-img-wrap">
+
+                        <!-- Product 1 -->
+
+                        <img src="BeeBeanie_433756a9-4e0c-40c3-8527-b4d487e16180_1500x1500.png"
+                            alt="Sepatu Sneaker Putih" loading="lazy" />
+                        <button class="product-eye" aria-label="Quick View">👁️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Tops</p>
+                        <h3 class="product-name">Beenie</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>(128)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div>
+                                <span class="product-price">Rp 450.000</span>
+                            </div>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card" style="animation-delay:0.1s">
+                    <div class="product-img-wrap">
+                        <img src="BeeHoodieFinalArtboard2_1500x1500.png" alt="Hoodie bee" loading="lazy" />
+                        <span class="product-badge">SALE</span>
+                        <button class="product-eye" aria-label="Quick View">👁 ️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Hoodie</p>
+                        <h3 class="product-name">Bee Hoodie</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>(89)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div>
+                                <span class="product-price">Rp 320.000</span>
+                                <span class="product-price-old">Rp 420.000</span>
+                            </div>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card" style="animation-delay:0.2s">
+                    <div class="product-img-wrap">
+                        <img src="Craftingtable.png" alt="Denim" loading="lazy" />
+                        <button class="product-eye" aria-label="Quick View">👁️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Bottoms</p>
+                        <h3 class="product-name">Brown denim</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>(214)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">Rp 185.000</span>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 4 -->
+
+                <article class="product-card" style="animation-delay:0.3s">
+                    <div class="product-img-wrap">
+                        <img src="witheredring c2a2342a-c24e-4aa7-abd5-6a2c2fee856d_1500x1500.png" alt="Jeans"
+                            loading="lazy" />
+                        <span class="product-badge">HOT</span>
+                        <button class="product-eye" aria-label="Quick View">👁️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Accessories</p>
+                        <h3 class="product-name">Withered Ring</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>(67)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">Rp 290.000</span>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 5 -->
+                <article class="product-card" style="animation-delay:0.4s">
+                    <div class="product-img-wrap">
+                        <img src="Wither_1500x1500.png" alt="Withered hoodie" loading="lazy" />
+                        <button class="product-eye" aria-label="Quick View">👁️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Hoodie</p>
+                        <h3 class="product-name">Withered Hoodie</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★★</span>
+                            <span>(153)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">Rp 210.000</span>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Product 6 -->
+                <article class="product-card" style="animation-delay:0.5s">
+                    <div class="product-img-wrap">
+                        <img src="WitherPantsColourFix_1500x1500.png" alt="Withered Pants" loading="lazy" />
+                        <span class="product-badge">NEW</span>
+                        <button class="product-eye" aria-label="Quick View">👁️</button>
+                    </div>
+                    <div class="product-info">
+                        <p class="product-category">Bottoms</p>
+                        <h3 class="product-name">Withered Pants</h3>
+                        <div class="product-rating">
+                            <span class="stars">★★★★☆</span>
+                            <span>(98)</span>
+                        </div>
+                        <div class="product-footer">
+                            <div>
+                                <span class="product-price">Rp 375.000</span>
+                            </div>
+                            <button class="btn-add">+ List</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+
+    <section class="newsletter" id="newsletter">
+        <h2>Get new updates from us</h2>
+        <p>Sign in to get a free 10% discount on first purchases</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email..." />
+            <button>Enter</button>
+        </div>
+    </section>
+
+    <!-- footer -->
+    <footer>
+        <span>© 2026 Stylit</span>
+        <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Support me</a></li>
+        </ul>
+    </footer>
+
+</body>
+
+</html>
